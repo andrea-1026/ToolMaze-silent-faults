@@ -1,188 +1,69 @@
-# ToolMaze
+# When Tools Lie: The Cost of Recovering from Silent Tool Faults in LLM Agents
 
-This project is from the paper "[When Tools Fail: Benchmarking Dynamic Replanning and Anomaly Recovery in LLM Agents
-](https://arxiv.org/abs/2606.05806)". 
-Evaluation framework for testing LLM agents on C1/C2/C3/C4 tool-use tasks
-under P0–P4 perturbation modes. The framework runs an agent inside a
-sandboxed tool runtime, intercepts tool calls to inject perturbations, and
-scores the result with a complexity-aware judge.
+CS6180 Generative AI final project (Northeastern University, Fall 2026) by Jing Liu (Andrea).
 
-## Project Layout
+This fork of [ToolMaze](https://github.com/Zhudongsheng75/ToolMaze) (Zhu et al., arXiv:2606.05806) studies what happens when a tool silently returns a well-formed but wrong value, and what it costs to defend against it. It compares three prompt-level strategies (no mitigation, self-check, redundant tool calls) under three conditions (no fault, ToolMaze's native fault, and a new *plausible* fault) and computes the fault rate at which redundant verification becomes cost-effective.
 
-```
-ToolMaze/
-├── toolmaze/              # Core runtime (ExecutionContext, ToolExecutor, ...)
-├── tools/                 # Tool plugins (273 plugins) and YAML definitions
-│   ├── definitions/       # Tool spec YAMLs (Source / Processor / Action)
-│   └── plugins/           # Executable plugin modules
-├── data/
-│   ├── perturbed_tasks/   # Task JSONs grouped by complexity (c1..c4)
-|   ├── tasks/             # Task JSONs generated from templates
-│   └── templates/         # DAG templates used by the judge
-├── evaluation/
-│   ├── core/              # sandbox.py, judge.py, metrics.py
-│   ├── agents/            # OpenAI / Anthropic / VLLM / MCP agents
-│   ├── utils/             # trace_logger, result_saver
-│   ├── configs/           # YAML configs
-│   ├── scripts/           # run_eval.py, find_failed_inferences.py
-│   └── results/           # Output directory (auto-populated)
-├── run_api_eval.py        # Single-model API-based runner
-├── run_batch_api_eval.py  # Multi-model concurrent runner with retry loop
-└── requirements.txt
-```
+The original ToolMaze documentation is in `README.md`.
 
-## Quick Start
+## What this fork adds
 
-### 1. Install dependencies
+| File | Purpose |
+|---|---|
+| `scripts/make_plausible.py` | Builds the plausible-fault tasks: shifts one numeric value by 8–15% if it is real data, new to the agent at the fault, and reused by a later step. Writes `data/plausible_tasks/` and `manifest.json` (seed 42). |
+| `scripts/run_experiments.py` | Runs every (strategy, condition) cell for one model through ToolMaze's evaluator, one generated config per cell. |
+| `scripts/analyze.py` | Computes success, retry, propagation and token metrics, the crossover fault rates with bootstrap CIs, and the figures. |
+| `scripts/check_seen.py` | Shows whether the clean or corrupted value appears in a run's trajectory. |
+| `evaluation/agents/openai_agent.py` | Adds a `mitigation` option (`none`, `self_check`, `redundant`, `fault_aware`) appended to the system prompt. |
+| `evaluation/scripts/run_eval.py` | Passes the `mitigation` option from the config to the agent. |
+| `analysis/` | Result tables (`summary.csv`, `crossover.csv`, `error_categories.csv`, `runs.csv`) and figures. |
+
+## Setup
 
 ```bash
-conda create -n toolmaze python=3.10 -y
-conda activate toolmaze
+python3 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 2. Configure API credentials
+Download the ToolMaze dataset from https://huggingface.co/datasets/dongsheng/ToolMaze and place `perturbed_tasks/`, `tasks/` and `templates/` under `data/`.
 
-Edit `evaluation/configs/openai_eval_config_c1.yaml`:
-
-```yaml
-agent:
-  type: "openai"          # or "anthropic", "vllm", "mcp"
-  model: "gpt-4o"
-  api_key: "${OPENAI_API_KEY}"
-  base_url: "https://api.openai.com/v1"
-
-judge:
-  model: "gpt-4o"
-  api_key: "${OPENAI_API_KEY}"
-  base_url: "https://api.openai.com/v1"
-```
+Models are called through [OpenRouter](https://openrouter.ai). Set your key as an environment variable; never write it into a config file:
 
 ```bash
-export OPENAI_API_KEY="your-key"
+export OPENAI_API_KEY="sk-or-..."
 ```
 
-### 3. Download dataset
-
-You can download the dataset from [this link](https://huggingface.co/datasets/dongsheng/ToolMaze) and unzip it into `data`.
-
-### 4. Run evaluation
-
-**Single task / category:**
+## Reproduce the experiments
 
 ```bash
-# Single task (category auto-inferred from task ID)
-python evaluation/scripts/run_eval.py --task-id C1_task_001_P0
+# 1. Build the 32 plausible-fault tasks (C1-C3)
+python scripts/make_plausible.py
 
-# All P0 tasks in c1
-python evaluation/scripts/run_eval.py --modes P0
+# 2. Run all strategies and conditions
+python scripts/run_experiments.py --model google/gemma-4-26b-a4b-it --workers 3
+python scripts/run_experiments.py --model openai/gpt-5.5 --strategies none --workers 1
 
-# Full c3 sweep
-python evaluation/scripts/run_eval.py --task-category c3 --modes P0 P1 P2 P3 P4
-
-# Override agent + model from CLI
-python evaluation/scripts/run_eval.py --agent-type openai --model gpt-4o --modes P0 P1
+# 3. Compute metrics, crossover points and figures
+python scripts/analyze.py
 ```
 
-**Single model, all categories (uses `evaluation/configs/openai_eval_config_c1.yaml`
-as the base config and overrides agent fields):**
+Runs are cached: an existing result is not re-run. A run that failed at the API (for example, insufficient credit) is saved with zero tokens and an `Error during execution` message; delete those result files before re-running. `run_experiments.py` prints any such runs at the end.
 
-```bash
-python run_api_eval.py --models gpt-4o
-python run_api_eval.py --models gpt-4o --categories c3 c4
-python run_api_eval.py --models gpt-4o --modes P2 P4
-```
+Every run uses ToolMaze's fault-free system prompt (`force_p0_prompt: true`), so the agent is never told whether faults are present.
 
-**Concurrent batch over multiple models (with delete-and-retry):**
+## Main results (Gemma 4 26B, 32 tasks, lenient success)
 
-Edit the `MODELS` dict at the top of
-`run_batch_api_eval.py`, then:
+| Strategy | No fault | Native fault | Plausible fault | Wrong value spreads (plausible) | Mean tokens |
+|---|---|---|---|---|---|
+| None | 75% | 6% | 6% | 66% | 18.6k |
+| Self-check | 75% | 19% | 0% | 59% | 19.6k |
+| Redundant calls | 63% | 63% | 47% | 16% | 26.7k |
 
-```bash
-python run_batch_api_eval.py
-python run_batch_api_eval.py --categories c3 c4
-python run_batch_api_eval.py --modes P2 P4
-```
+Redundant calls become cheaper per successful task than the self-check once about 43% (plausible faults, 95% CI 18–58%) to 53% (native faults, CI 24–80%) of tasks hit a faulty tool. GPT-5.5 without mitigation never re-called the tool after a plausible fault and spread the wrong value in 68% of runs.
 
-## Output Files
+## Notes
 
-Results are saved under `evaluation/results/{model}/{fc|mcp}/{c1|c2|c3|c4}/`:
-
-```
-inferences/{task_id}_{mode}_inference.json   # Full message trace + token usage
-evaluations/{task_id}_{mode}_eval.json       # Judge verdict + reasoning
-metrics/metrics_report_{timestamp}.json      # Aggregated TSR / PRR / RC
-reports/                                     # Optional text reports
-```
-
-`fc` = native function calling agents (openai / anthropic / vllm).
-`mcp` = prompt-based MCP-style tool calling.
-
-## Metrics
-
-**TSR (Task Success Rate)**
-
-```
-TSR_mode = Count(Pass runs in mode) / Total runs in mode
-```
-
-**PRR (Perturbation Recovery Rate)**
-
-```
-PRR_mode = Count(Hit and recover in mode) / Count(Hit in mode)
-```
-
-`Hit` = the run actually touched a perturbed tool call
-(`metadata.perturbation_status == "perturbed"` in the saved trace).
-
-**RC (Recovery Cost)**
-
-```
-For each run r in mode:
-  RC_r = 0,                                   if r does not hit the perturbation
-  RC_r = 1,                                   if r hits but fails to recover
-  RC_r = 1 - C_oracle(r) / max(C_act, C_oracle), if r hits and recovers
-
-RC_mode = mean(RC_r over runs in mode)
-```
-
-- `C_act` — number of tool-call results from the first perturbed hit to end of run.
-- `C_oracle` — minimum recovery suffix cost derived from the task structure.
-- `RC ∈ [0, 1]`. No-hit runs contribute 0, hit-and-fail runs contribute 1.
-
-## How Perturbation Injection Works
-
-`evaluation/core/sandbox.py` wraps the tool runtime with an
-`ExecutionEngine`:
-
-- C1: a single perturbation point per task.
-- C2 / C3: per-path perturbation maps, activated via *first-touch* on an
-  alternative tool.
-- C4: per-slot first-touch — each slot's first-called tool becomes the
-  victim for that slot.
-- P1 / P3: transient perturbation (only the first call to the victim
-  returns the corrupted output).
-- P2 / P4: persistent perturbation (every call returns corrupted output).
-
-The trace logger records every round, tool call, perturbation status, and
-token count so the judge can score recovery behaviour.
-
-## Adding a new agent backend
-
-Implement `evaluation/agents/<name>_agent.py` exposing a class that
-inherits `BaseAgent` (see `base_agent.py`), then register it in
-`evaluation/agents/__init__.py` and add a branch in
-`evaluation/scripts/run_eval.py:create_agent()`.
-
-## Citation
-```bibtex
-@misc{zhu2026toolsfailbenchmarkingdynamic,
-      title={When Tools Fail: Benchmarking Dynamic Replanning and Anomaly Recovery in LLM Agents}, 
-      author={Dongsheng Zhu and Xuchen Ma and Yucheng Shen and Xiang Li and Yukun Zhao and Shuaiqiang Wang and Lingyong Yan and Dawei Yin},
-      year={2026},
-      eprint={2606.05806},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI},
-      url={https://arxiv.org/abs/2606.05806}, 
-}
-```
+- Each (task, strategy, condition) cell was run once, at temperature 1.
+- Faults are transient: the first call to the victim tool is corrupted and later calls are clean.
+- Lenient success ignores skipped `build_*` helper tools, which all models frequently skip regardless of faults.
