@@ -1,0 +1,10 @@
+strategy,condition,accepted faulty output (no retry),fault not reached,incomplete: skipped a required sub-task,pass,"retried, but a sub-task is missing"
+none,P0,0,0,8,24,0
+none,P3_native,26,1,0,2,3
+none,P3_plausible,29,1,0,2,0
+redundant,P0,0,0,12,20,0
+redundant,P3_native,3,1,0,20,8
+redundant,P3_plausible,9,1,0,15,7
+self_check,P0,0,0,8,24,0
+self_check,P3_native,22,1,0,6,3
+self_check,P3_plausible,31,1,0,0,0

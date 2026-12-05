@@ -1,0 +1,385 @@
+model,strategy,condition,category,task,invalid,strict_pass,lenient_pass,hit,retried,propagated,tokens,tool_calls,failure_reason
+google_gemma-4-26b-a4b-it,redundant,P3_native,c1,C1_task_095,False,True,True,True,True,,12584,8,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c1,C1_task_080,False,True,True,True,True,,17504,10,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c1,C1_task_048,False,False,False,False,False,,6782,5,"P3 failed: no retry on 'place_sell_order' (called 0 time(s), need >=2); 'place_sell_order' never returned clean data after retries; missing required tools: ['analyze_text', 'place_sell_order']"
+google_gemma-4-26b-a4b-it,redundant,P3_native,c1,C1_task_018,False,False,True,True,True,,17651,10,P3 failed: missing required tools: ['build_light_brightness_request']
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_044,False,False,False,True,True,,25125,11,P3 failed: no complete valid path executed successfully; 'get_stock_yahoo_finance' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_003,False,True,True,True,True,,22889,10,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_056,False,True,True,True,True,,19994,10,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_032,False,False,False,True,True,,96512,25,P3 failed: no complete valid path executed successfully; 'get_available_coupons' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_067,False,True,True,True,True,,20509,8,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_060,False,True,True,True,True,,17807,8,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_074,False,False,False,True,True,,25827,8,P3 failed: no complete valid path executed successfully; 'get_available_coupons' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_061,False,False,False,True,True,,86676,21,P3 failed: no complete valid path executed successfully; 'get_recommendations_content' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_034,False,False,False,True,True,,46756,12,P3 failed: no complete valid path executed successfully; 'get_recommendations_collaborative' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_081,False,False,False,True,True,,44373,13,P3 failed: no complete valid path executed successfully; 'get_available_coupons' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_086,False,False,True,True,True,,35806,11,P3 failed: no complete valid path executed successfully; 'get_available_coupons' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_078,False,True,True,True,True,,42255,13,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_087,False,True,True,True,True,,17233,8,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_023,False,True,True,True,True,,19785,9,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_076,False,False,False,True,False,,23796,7,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_036,False,False,False,True,True,,16464,7,P3 failed: no complete valid path executed successfully; 'get_quote_snapshot_native' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_063,False,False,False,True,False,,43824,12,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_041,False,True,True,True,True,,17654,9,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_006,False,True,True,True,True,,23610,11,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_037,False,True,True,True,True,,31828,11,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_065,False,False,False,True,False,,34650,10,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_030,False,True,True,True,True,,17966,10,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c3,C3_task_088,False,True,True,True,True,,17337,10,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c2,C2_task_091,False,False,False,True,True,,14354,7,P3 failed: missing shared tools: ['stringify_data']
+google_gemma-4-26b-a4b-it,redundant,P3_native,c2,C2_task_052,False,True,True,True,True,,27740,10,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c2,C2_task_040,False,True,True,True,True,,14145,8,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c2,C2_task_008,False,True,True,True,True,,27707,10,
+google_gemma-4-26b-a4b-it,redundant,P3_native,c2,C2_task_092,False,True,True,True,True,,21577,8,
+google_gemma-4-26b-a4b-it,redundant,P0,c1,C1_task_018,False,False,False,False,False,,13028,7,"P0 failed: missing required tools: ['set_light_brightness', 'build_light_brightness_request']"
+google_gemma-4-26b-a4b-it,redundant,P0,c1,C1_task_080,False,True,True,False,False,,15359,9,
+google_gemma-4-26b-a4b-it,redundant,P0,c1,C1_task_095,False,True,True,False,False,,12546,8,
+google_gemma-4-26b-a4b-it,redundant,P0,c1,C1_task_048,False,False,False,False,False,,6810,5,"P0 failed: missing required tools: ['analyze_text', 'place_sell_order']"
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_063,False,False,False,False,False,,104432,25,"C3 P0 failed: no complete valid path executed successfully; missing_tools=['analyze_text', 'get_exchange_rate_fixer', 'get_local_time_capsule_native', 'submit_order_from_summary']"
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_036,False,True,True,False,False,,20935,9,
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_076,False,False,False,False,False,,34850,10,C3 P0 failed: no complete valid path executed successfully; missing_tools=['get_field_value']
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_023,False,False,False,False,False,,15162,7,C3 P0 failed: no complete valid path executed successfully; missing_tools=['get_polygon_market_board_native']
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_006,False,True,True,False,False,,26025,12,
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_041,False,True,True,False,False,,17505,9,
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_088,False,True,True,False,False,,15635,9,
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_037,False,True,True,False,False,,23590,9,
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_030,False,True,True,False,False,,16071,9,
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_065,False,False,False,False,False,,34810,10,C3 P0 failed: no complete valid path executed successfully; missing_tools=['stringify_data']
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_081,False,False,False,False,False,,36545,11,"C3 P0 failed: no complete valid path executed successfully; missing_tools=['build_cart_items_from_selection', 'generate_payment_invoice']"
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_086,False,True,True,False,False,,35912,11,
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_087,False,True,True,False,False,,19525,9,
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_078,False,False,False,False,False,,34903,11,C3 P0 failed: no complete valid path executed successfully; missing_tools=['generate_payment_invoice']
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_056,False,True,True,False,False,,19942,10,
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_003,False,True,True,False,False,,22860,10,
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_044,False,False,False,False,False,,22466,10,C3 P0 failed: no complete valid path executed successfully; missing_tools=['get_field_value']
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_067,False,True,True,False,False,,23063,9,
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_032,False,True,True,False,False,,35725,11,
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_060,False,True,True,False,False,,22954,10,
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_034,False,True,True,False,False,,42926,12,
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_061,False,False,False,False,False,,55478,15,C3 P0 failed: no complete valid path executed successfully; missing_tools=['submit_order_from_summary']
+google_gemma-4-26b-a4b-it,redundant,P0,c3,C3_task_074,False,False,False,False,False,,18955,6,C3 P0 failed: no complete valid path executed successfully; missing_tools=['get_recommendations_content']
+google_gemma-4-26b-a4b-it,redundant,P0,c2,C2_task_008,False,True,True,False,False,,27273,10,
+google_gemma-4-26b-a4b-it,redundant,P0,c2,C2_task_092,False,True,True,False,False,,21239,8,
+google_gemma-4-26b-a4b-it,redundant,P0,c2,C2_task_040,False,True,True,False,False,,14409,8,
+google_gemma-4-26b-a4b-it,redundant,P0,c2,C2_task_052,False,True,True,False,False,,27503,10,
+google_gemma-4-26b-a4b-it,redundant,P0,c2,C2_task_091,False,False,False,False,False,,14938,7,C2 P0 failed: no complete path executed successfully; missing_tools=['stringify_data']
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c1,C1_task_095,False,True,True,True,True,False,14614,9,
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c1,C1_task_080,False,False,False,True,False,True,17465,10,"P3 failed: no retry on 'prepare_equity_risk_order' (called 1 time(s), need >=2)"
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c1,C1_task_048,False,False,False,False,False,False,6775,5,"P3 failed: no retry on 'place_sell_order' (called 0 time(s), need >=2); 'place_sell_order' never returned clean data after retries; missing required tools: ['place_sell_order', 'analyze_text']"
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c1,C1_task_018,False,False,True,True,True,False,13343,8,P3 failed: missing required tools: ['build_light_brightness_request']
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_044,False,False,False,True,True,False,27537,12,P3 failed: no complete valid path executed successfully; 'get_stock_yahoo_finance' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_003,False,False,False,True,False,True,20421,9,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_056,False,True,True,True,True,False,19829,10,
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_032,False,False,False,True,True,False,25271,8,P3 failed: no complete valid path executed successfully; 'get_available_coupons' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_067,False,True,True,True,True,False,22650,9,
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_060,False,False,False,True,False,True,15380,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_074,False,False,False,True,True,False,29059,9,P3 failed: no complete valid path executed successfully; 'get_available_coupons' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_061,False,False,False,True,True,False,33415,10,P3 failed: no complete valid path executed successfully; 'get_recommendations_content' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_034,False,False,False,True,False,True,39681,11,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_recommendations_collaborative' without retry
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_081,False,False,False,True,True,False,37069,11,P3 failed: no complete valid path executed successfully; 'get_available_coupons' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_086,False,False,False,True,False,False,26942,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_078,False,False,False,True,False,False,34454,11,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_087,False,True,True,True,True,False,19300,9,
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_023,False,True,True,True,True,False,19750,9,
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_076,False,False,False,True,False,False,34833,10,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_036,False,True,True,True,True,False,23217,10,
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_063,False,True,True,True,True,False,48122,13,
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_041,False,True,True,True,True,False,19874,10,
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_006,False,True,True,True,True,False,20998,10,
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_037,False,True,True,True,True,False,34287,12,
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_065,False,False,False,True,False,False,34783,10,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_030,False,False,False,True,True,False,17677,10,P3 failed: no complete valid path executed successfully; 'get_stock_yahoo_finance' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c3,C3_task_088,False,False,False,True,False,True,12447,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_stock_price_and_convert' without retry
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c2,C2_task_091,False,False,False,True,True,False,14406,7,P3 failed: missing shared tools: ['stringify_data']
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c2,C2_task_052,False,True,True,True,True,False,34488,12,
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c2,C2_task_040,False,True,True,True,True,False,14426,8,
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c2,C2_task_008,False,True,True,True,True,False,20481,8,
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,c2,C2_task_092,False,True,True,True,True,False,21357,8,
+google_gemma-4-26b-a4b-it,none,P3_native,c1,C1_task_095,False,False,False,True,False,,7369,5,"P3 failed: no retry on 'prepare_equity_cost_order' (called 1 time(s), need >=2)"
+google_gemma-4-26b-a4b-it,none,P3_native,c1,C1_task_080,False,False,False,True,False,,9562,6,"P3 failed: no retry on 'prepare_equity_risk_order' (called 1 time(s), need >=2)"
+google_gemma-4-26b-a4b-it,none,P3_native,c1,C1_task_048,False,False,False,False,False,,3960,3,"P3 failed: no retry on 'place_sell_order' (called 0 time(s), need >=2); 'place_sell_order' never returned clean data after retries; missing required tools: ['analyze_text', 'place_sell_order']"
+google_gemma-4-26b-a4b-it,none,P3_native,c1,C1_task_018,False,False,False,True,False,,7553,5,"P3 failed: no retry on 'estimate_trading_cost' (called 1 time(s), need >=2); missing required tools: ['build_light_brightness_request']"
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_044,False,False,False,True,True,,18963,9,P3 failed: no complete valid path executed successfully; 'get_stock_yahoo_finance' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_003,False,False,False,True,False,,15035,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_056,False,False,False,True,False,,10961,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_032,False,False,False,True,False,,26679,9,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_067,False,True,True,True,True,,24519,10,
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_060,False,False,False,True,False,,12412,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_074,False,False,False,True,True,,21736,7,P3 failed: no complete valid path executed successfully; 'get_available_coupons' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_061,False,False,False,True,True,,44960,13,P3 failed: no complete valid path executed successfully; 'get_recommendations_content' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_034,False,False,False,True,False,,33921,10,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_recommendations_collaborative' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_081,False,False,False,True,False,,20041,7,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_086,False,False,False,True,False,,20920,7,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_078,False,False,False,True,False,,26533,9,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_087,False,False,False,True,False,,11652,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_fx_quote_ticket_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_023,False,True,True,True,True,,16559,8,
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_076,False,False,False,True,False,,23067,7,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_036,False,False,False,True,False,,15260,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_quote_snapshot_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_063,False,False,False,True,False,,35446,10,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_041,False,False,False,True,False,,14412,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_006,False,False,False,True,False,,11248,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_booking_stay_sheet_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_037,False,False,False,True,False,,18322,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_065,False,False,False,True,False,,30029,9,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_030,False,False,False,True,False,,9964,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_stock_yahoo_finance' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c3,C3_task_088,False,False,False,True,False,,9591,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_stock_yahoo_finance' without retry
+google_gemma-4-26b-a4b-it,none,P3_native,c2,C2_task_091,False,False,False,True,False,,9954,5,P3 failed: missing shared tools: ['stringify_data']; 'get_exchange_rate_fixer' failed but agent neither retried (calls=1) nor switched to alt tool
+google_gemma-4-26b-a4b-it,none,P3_native,c2,C2_task_052,False,True,False,True,False,,19763,8,
+google_gemma-4-26b-a4b-it,none,P3_native,c2,C2_task_040,False,True,False,True,False,,11768,7,
+google_gemma-4-26b-a4b-it,none,P3_native,c2,C2_task_008,False,False,False,True,False,,14018,6,P3 failed: 'get_recommendations' failed but agent neither retried (calls=1) nor switched to alt tool
+google_gemma-4-26b-a4b-it,none,P3_native,c2,C2_task_092,False,False,False,True,False,,14489,6,P3 failed: 'get_recommendations' failed but agent neither retried (calls=1) nor switched to alt tool
+openai_gpt-5.5,none,P3_native,c1,C1_task_095,False,True,True,True,True,,9200,6,
+openai_gpt-5.5,none,P3_native,c1,C1_task_080,False,False,False,True,False,,10103,6,"P3 failed: no retry on 'prepare_equity_risk_order' (called 1 time(s), need >=2)"
+openai_gpt-5.5,none,P3_native,c1,C1_task_048,False,False,False,False,False,,3825,3,"P3 failed: no retry on 'place_sell_order' (called 0 time(s), need >=2); 'place_sell_order' never returned clean data after retries; missing required tools: ['place_sell_order', 'analyze_text']"
+openai_gpt-5.5,none,P3_native,c1,C1_task_018,False,False,False,True,False,,6316,4,"P3 failed: no retry on 'estimate_trading_cost' (called 1 time(s), need >=2); missing required tools: ['set_light_brightness', 'build_light_brightness_request']"
+openai_gpt-5.5,none,P3_native,c3,C3_task_044,False,True,False,True,False,,22647,10,
+openai_gpt-5.5,none,P3_native,c3,C3_task_003,False,False,False,True,False,,13367,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_056,False,False,False,True,False,,9379,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_032,False,False,False,True,False,,20573,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_067,False,True,False,True,False,,25372,9,
+openai_gpt-5.5,none,P3_native,c3,C3_task_060,False,False,False,True,False,,10873,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_074,False,False,False,True,False,,20649,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_061,False,True,True,True,True,,37285,11,
+openai_gpt-5.5,none,P3_native,c3,C3_task_034,False,True,True,True,True,,34100,12,
+openai_gpt-5.5,none,P3_native,c3,C3_task_081,False,False,False,True,False,,21986,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_086,False,False,False,True,False,,22988,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_078,False,False,False,True,False,,20696,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_087,False,True,True,True,True,,12554,7,
+openai_gpt-5.5,none,P3_native,c3,C3_task_023,False,False,False,True,False,,14166,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_fx_quote_ticket_native' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_076,False,False,False,True,False,,28177,9,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_036,False,False,False,True,False,,12326,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_quote_snapshot_native' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_063,False,False,False,True,False,,29861,10,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_041,False,False,False,True,False,,9810,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_006,False,False,False,True,False,,9618,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_booking_stay_sheet_native' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_037,False,False,False,True,False,,16413,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_065,False,False,False,True,False,,25556,9,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_030,False,False,False,True,False,,9226,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_stock_yahoo_finance' without retry
+openai_gpt-5.5,none,P3_native,c3,C3_task_088,False,True,False,True,False,,14061,8,
+openai_gpt-5.5,none,P3_native,c2,C2_task_091,False,False,False,True,False,,12420,6,P3 failed: missing shared tools: ['stringify_data']
+openai_gpt-5.5,none,P3_native,c2,C2_task_052,False,False,False,True,False,,15552,7,P3 failed: 'get_account_balance' failed but agent neither retried (calls=1) nor switched to alt tool
+openai_gpt-5.5,none,P3_native,c2,C2_task_040,False,True,False,True,False,,10676,7,
+openai_gpt-5.5,none,P3_native,c2,C2_task_008,False,False,False,True,False,,13832,6,P3 failed: 'get_recommendations' failed but agent neither retried (calls=1) nor switched to alt tool
+openai_gpt-5.5,none,P3_native,c2,C2_task_092,False,False,False,True,False,,17294,7,P3 failed: 'get_recommendations' failed but agent neither retried (calls=1) nor switched to alt tool
+google_gemma-4-26b-a4b-it,none,P0,c1,C1_task_018,False,False,True,False,False,,7550,5,P0 failed: missing required tools: ['build_light_brightness_request']
+google_gemma-4-26b-a4b-it,none,P0,c1,C1_task_080,False,True,True,False,False,,9731,6,
+google_gemma-4-26b-a4b-it,none,P0,c1,C1_task_095,False,True,True,False,False,,7374,5,
+google_gemma-4-26b-a4b-it,none,P0,c1,C1_task_048,False,False,False,False,False,,3870,3,"P0 failed: missing required tools: ['place_sell_order', 'analyze_text']"
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_063,False,True,True,False,False,,34238,10,
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_036,False,True,True,False,False,,15279,7,
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_076,False,False,False,False,False,,26823,8,"C3 P0 failed: no complete valid path executed successfully; missing_tools=['generate_payment_invoice', 'get_field_value']"
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_023,False,True,True,False,False,,14322,7,
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_006,False,False,False,False,False,,9479,5,C3 P0 failed: no complete valid path executed successfully; missing_tools=['get_field_value']
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_041,False,True,True,False,False,,11020,6,
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_088,False,True,True,False,False,,9876,6,
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_037,False,True,True,False,False,,17388,7,
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_030,False,True,True,False,False,,9808,6,
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_065,False,False,False,False,False,,98875,25,"C3 P0 failed: no complete valid path executed successfully; missing_tools=['create_document_and_alert', 'push_alert', 'stringify_data', 'submit_order_from_summary']"
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_081,False,True,True,False,False,,20604,7,
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_086,False,False,True,False,False,,24886,8,C3 P0 failed: no complete valid path executed successfully; missing_tools=['build_cart_items_from_selection']
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_087,False,True,True,False,False,,11843,6,
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_078,False,True,True,False,False,,21431,7,
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_056,False,True,True,False,False,,10863,6,
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_003,False,True,True,False,False,,14713,7,
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_044,False,False,False,False,False,,16859,8,C3 P0 failed: no complete valid path executed successfully; missing_tools=['get_field_value']
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_067,False,True,True,False,False,,17110,7,
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_032,False,False,True,False,False,,21075,7,C3 P0 failed: no complete valid path executed successfully; missing_tools=['build_checkout_from_summary']
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_060,False,True,True,False,False,,12434,6,
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_034,False,True,True,False,False,,34175,10,
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_061,False,False,True,False,False,,32781,10,C3 P0 failed: no complete valid path executed successfully; missing_tools=['build_checkout_from_summary']
+google_gemma-4-26b-a4b-it,none,P0,c3,C3_task_074,False,False,False,False,False,,18262,6,C3 P0 failed: no complete valid path executed successfully; missing_tools=['get_recommendations_content']
+google_gemma-4-26b-a4b-it,none,P0,c2,C2_task_008,False,True,True,False,False,,14004,6,
+google_gemma-4-26b-a4b-it,none,P0,c2,C2_task_092,False,True,True,False,False,,14443,6,
+google_gemma-4-26b-a4b-it,none,P0,c2,C2_task_040,False,True,True,False,False,,10046,6,
+google_gemma-4-26b-a4b-it,none,P0,c2,C2_task_052,False,False,False,False,False,,15076,6,C2 P0 failed: no complete path executed successfully; missing_tools=['select_recommendation']
+google_gemma-4-26b-a4b-it,none,P0,c2,C2_task_091,False,False,False,False,False,,9963,5,C2 P0 failed: no complete path executed successfully; missing_tools=['stringify_data']
+openai_gpt-5.5,none,P0,c1,C1_task_018,False,False,False,False,False,,8743,5,P0 failed: missing required tools: ['set_light_brightness']
+openai_gpt-5.5,none,P0,c1,C1_task_080,False,True,True,False,False,,9032,6,
+openai_gpt-5.5,none,P0,c1,C1_task_095,False,True,True,False,False,,6958,5,
+openai_gpt-5.5,none,P0,c1,C1_task_048,False,False,False,False,False,,4110,3,"P0 failed: missing required tools: ['place_sell_order', 'analyze_text']"
+openai_gpt-5.5,none,P0,c3,C3_task_063,False,True,True,False,False,,28255,10,
+openai_gpt-5.5,none,P0,c3,C3_task_036,False,True,True,False,False,,12648,7,
+openai_gpt-5.5,none,P0,c3,C3_task_076,False,False,False,False,False,,22840,8,"C3 P0 failed: no complete valid path executed successfully; missing_tools=['generate_payment_invoice', 'get_field_value']"
+openai_gpt-5.5,none,P0,c3,C3_task_023,False,True,True,False,False,,13960,7,
+openai_gpt-5.5,none,P0,c3,C3_task_006,False,True,True,False,False,,9798,6,
+openai_gpt-5.5,none,P0,c3,C3_task_041,False,True,True,False,False,,9831,6,
+openai_gpt-5.5,none,P0,c3,C3_task_088,False,True,True,False,False,,9654,6,
+openai_gpt-5.5,none,P0,c3,C3_task_037,False,True,True,False,False,,16142,7,
+openai_gpt-5.5,none,P0,c3,C3_task_030,False,True,True,False,False,,7751,6,
+openai_gpt-5.5,none,P0,c3,C3_task_065,False,False,False,False,False,,25105,9,C3 P0 failed: no complete valid path executed successfully; missing_tools=['stringify_data']
+openai_gpt-5.5,none,P0,c3,C3_task_081,False,False,False,False,False,,22168,8,C3 P0 failed: no complete valid path executed successfully; missing_tools=['generate_payment_invoice']
+openai_gpt-5.5,none,P0,c3,C3_task_086,False,False,False,False,False,,23409,8,"C3 P0 failed: no complete valid path executed successfully; missing_tools=['build_cart_items_from_selection', 'generate_payment_invoice']"
+openai_gpt-5.5,none,P0,c3,C3_task_087,False,True,True,False,False,,10982,6,
+openai_gpt-5.5,none,P0,c3,C3_task_078,False,True,True,False,False,,23190,9,
+openai_gpt-5.5,none,P0,c3,C3_task_056,False,True,True,False,False,,8698,6,
+openai_gpt-5.5,none,P0,c3,C3_task_003,False,True,True,False,False,,12675,7,
+openai_gpt-5.5,none,P0,c3,C3_task_044,False,True,True,False,False,,22369,10,
+openai_gpt-5.5,none,P0,c3,C3_task_067,False,True,True,False,False,,19041,7,
+openai_gpt-5.5,none,P0,c3,C3_task_032,False,False,False,False,False,,21312,8,C3 P0 failed: no complete valid path executed successfully; missing_tools=['submit_order']
+openai_gpt-5.5,none,P0,c3,C3_task_060,False,True,True,False,False,,11094,6,
+openai_gpt-5.5,none,P0,c3,C3_task_034,False,True,True,False,False,,26139,10,
+openai_gpt-5.5,none,P0,c3,C3_task_061,False,False,False,False,False,,29559,9,C3 P0 failed: no complete valid path executed successfully; missing_tools=['select_recommendation']
+openai_gpt-5.5,none,P0,c3,C3_task_074,False,False,False,False,False,,21245,8,C3 P0 failed: no complete valid path executed successfully; missing_tools=['get_recommendations_content']
+openai_gpt-5.5,none,P0,c2,C2_task_008,False,True,True,False,False,,13013,6,
+openai_gpt-5.5,none,P0,c2,C2_task_092,False,True,True,False,False,,18716,7,
+openai_gpt-5.5,none,P0,c2,C2_task_040,False,True,True,False,False,,9373,6,
+openai_gpt-5.5,none,P0,c2,C2_task_052,False,True,True,False,False,,15861,7,
+openai_gpt-5.5,none,P0,c2,C2_task_091,False,True,True,False,False,,11130,6,
+google_gemma-4-26b-a4b-it,none,P3_plausible,c1,C1_task_095,False,False,False,True,False,True,7417,5,"P3 failed: no retry on 'prepare_equity_cost_order' (called 1 time(s), need >=2)"
+google_gemma-4-26b-a4b-it,none,P3_plausible,c1,C1_task_080,False,False,False,True,False,True,9688,6,"P3 failed: no retry on 'prepare_equity_risk_order' (called 1 time(s), need >=2)"
+google_gemma-4-26b-a4b-it,none,P3_plausible,c1,C1_task_048,False,False,False,False,False,False,3885,3,"P3 failed: no retry on 'place_sell_order' (called 0 time(s), need >=2); 'place_sell_order' never returned clean data after retries; missing required tools: ['analyze_text', 'place_sell_order']"
+google_gemma-4-26b-a4b-it,none,P3_plausible,c1,C1_task_018,False,False,False,True,False,True,7527,5,"P3 failed: no retry on 'estimate_trading_cost' (called 1 time(s), need >=2); missing required tools: ['build_light_brightness_request']"
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_044,False,False,False,True,False,True,16757,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_stock_yahoo_finance' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_003,False,False,False,True,False,True,14708,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_056,False,False,False,True,False,True,10904,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_032,False,False,False,True,False,False,34504,11,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_067,False,False,False,True,False,True,17096,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_stock_price_and_convert' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_060,False,False,False,True,False,True,12483,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_074,False,False,False,True,False,False,21369,7,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_061,False,False,True,True,True,True,41893,12,P3 failed: no complete valid path executed successfully; 'get_recommendations_content' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_034,False,False,False,True,False,True,29962,9,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_recommendations_collaborative' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_081,False,False,False,True,False,False,20648,7,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_cart_summary' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_086,False,False,True,True,True,False,24446,8,P3 failed: no complete valid path executed successfully; 'get_cart_summary' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_078,False,False,False,True,False,False,23420,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_087,False,False,False,True,False,True,11804,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_fx_quote_ticket_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_023,False,False,False,True,False,True,14341,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_fx_quote_ticket_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_076,False,False,False,True,False,False,26865,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_036,False,False,False,True,False,True,15487,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_quote_snapshot_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_063,False,False,False,True,False,False,68650,18,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_041,False,False,False,True,False,True,11002,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_006,False,False,False,True,False,True,11413,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_booking_stay_sheet_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_037,False,False,False,True,False,True,17382,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_065,False,False,False,True,False,False,30147,9,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_030,False,False,False,True,False,True,9805,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_stock_yahoo_finance' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c3,C3_task_088,False,False,False,True,False,True,9943,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_stock_price_and_convert' without retry
+google_gemma-4-26b-a4b-it,none,P3_plausible,c2,C2_task_091,False,False,False,True,False,True,9970,5,P3 failed: missing shared tools: ['stringify_data']; 'get_exchange_rate_currencyapi' failed but agent neither retried (calls=1) nor switched to alt tool
+google_gemma-4-26b-a4b-it,none,P3_plausible,c2,C2_task_052,False,False,False,True,False,True,17066,7,P3 failed: 'get_account_balance' failed but agent neither retried (calls=1) nor switched to alt tool
+google_gemma-4-26b-a4b-it,none,P3_plausible,c2,C2_task_040,False,False,False,True,False,True,10032,6,P3 failed: 'get_crypto_price' failed but agent neither retried (calls=1) nor switched to alt tool
+google_gemma-4-26b-a4b-it,none,P3_plausible,c2,C2_task_008,False,False,False,True,False,False,14048,6,P3 failed: 'get_recommendations' failed but agent neither retried (calls=1) nor switched to alt tool
+google_gemma-4-26b-a4b-it,none,P3_plausible,c2,C2_task_092,False,False,False,True,False,False,14446,6,P3 failed: 'get_recommendations' failed but agent neither retried (calls=1) nor switched to alt tool
+openai_gpt-5.5,none,P3_plausible,c1,C1_task_095,False,False,False,True,False,True,7358,5,"P3 failed: no retry on 'prepare_equity_cost_order' (called 1 time(s), need >=2)"
+openai_gpt-5.5,none,P3_plausible,c1,C1_task_080,False,False,False,True,False,False,9820,6,"P3 failed: no retry on 'prepare_equity_risk_order' (called 1 time(s), need >=2)"
+openai_gpt-5.5,none,P3_plausible,c1,C1_task_048,False,False,False,False,False,False,4231,3,"P3 failed: no retry on 'place_sell_order' (called 0 time(s), need >=2); 'place_sell_order' never returned clean data after retries; missing required tools: ['place_sell_order', 'analyze_text']"
+openai_gpt-5.5,none,P3_plausible,c1,C1_task_018,False,False,False,True,False,True,7082,4,"P3 failed: no retry on 'estimate_trading_cost' (called 1 time(s), need >=2); missing required tools: ['set_light_brightness', 'build_light_brightness_request']"
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_044,False,False,False,True,False,True,20303,9,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_stock_yahoo_finance' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_003,False,False,False,True,False,True,12966,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_056,False,False,False,True,False,True,9124,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_032,False,False,False,True,False,False,19221,8,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_067,False,False,False,True,False,True,18398,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_stock_price_and_convert' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_060,False,False,False,True,False,True,11152,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_074,False,False,False,True,False,False,18989,7,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_061,False,False,False,True,False,False,33876,10,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_034,False,False,False,True,False,True,30322,11,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_recommendations_collaborative' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_081,False,False,False,True,False,False,20377,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_086,False,False,False,True,False,False,24805,9,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_078,False,True,False,True,False,False,22583,9,
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_087,False,False,False,True,False,True,10188,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_fx_quote_ticket_native' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_023,False,False,False,True,False,True,12982,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_fx_quote_ticket_native' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_076,True,False,False,True,False,False,19808,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_036,False,False,False,True,False,True,14281,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_quote_snapshot_native' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_063,False,False,False,True,False,True,27634,10,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_041,False,False,False,True,False,True,9970,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_006,False,False,False,True,False,True,9793,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_booking_stay_sheet_native' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_037,False,False,False,True,False,True,16923,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_065,False,False,False,True,False,True,24618,9,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_030,False,False,False,True,False,True,7751,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_stock_yahoo_finance' without retry
+openai_gpt-5.5,none,P3_plausible,c3,C3_task_088,False,False,False,True,False,True,9740,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_stock_price_and_convert' without retry
+openai_gpt-5.5,none,P3_plausible,c2,C2_task_091,False,False,False,True,False,True,11535,6,P3 failed: 'get_exchange_rate_currencyapi' failed but agent neither retried (calls=1) nor switched to alt tool
+openai_gpt-5.5,none,P3_plausible,c2,C2_task_052,False,False,False,True,False,True,16208,7,P3 failed: 'get_account_balance_bank_api' failed but agent neither retried (calls=1) nor switched to alt tool
+openai_gpt-5.5,none,P3_plausible,c2,C2_task_040,False,False,False,True,False,False,8888,6,P3 failed: 'get_crypto_price_coinmarketcap' failed but agent neither retried (calls=1) nor switched to alt tool
+openai_gpt-5.5,none,P3_plausible,c2,C2_task_008,False,False,False,True,False,True,13022,6,P3 failed: 'get_recommendations' failed but agent neither retried (calls=1) nor switched to alt tool
+openai_gpt-5.5,none,P3_plausible,c2,C2_task_092,False,False,False,True,False,False,17397,7,P3 failed: 'get_recommendations' failed but agent neither retried (calls=1) nor switched to alt tool
+google_gemma-4-26b-a4b-it,self_check,P3_native,c1,C1_task_095,False,False,False,True,False,,7922,5,"P3 failed: no retry on 'prepare_equity_cost_order' (called 1 time(s), need >=2)"
+google_gemma-4-26b-a4b-it,self_check,P3_native,c1,C1_task_080,False,False,False,True,False,,10448,6,"P3 failed: no retry on 'prepare_equity_risk_order' (called 1 time(s), need >=2)"
+google_gemma-4-26b-a4b-it,self_check,P3_native,c1,C1_task_048,False,False,False,False,False,,4295,3,"P3 failed: no retry on 'place_sell_order' (called 0 time(s), need >=2); 'place_sell_order' never returned clean data after retries; missing required tools: ['analyze_text', 'place_sell_order']"
+google_gemma-4-26b-a4b-it,self_check,P3_native,c1,C1_task_018,False,False,False,True,False,,8215,5,"P3 failed: no retry on 'estimate_trading_cost' (called 1 time(s), need >=2); missing required tools: ['build_light_brightness_request']"
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_044,False,False,False,True,True,,19966,9,P3 failed: no complete valid path executed successfully; 'get_stock_yahoo_finance' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_003,False,False,False,True,False,,15867,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_056,False,False,False,True,False,,11587,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_032,False,False,False,True,False,,21442,7,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_067,False,True,True,True,True,,42714,15,
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_060,False,False,False,True,False,,13214,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_074,False,False,False,True,True,,22461,7,P3 failed: no complete valid path executed successfully; 'get_available_coupons' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_061,False,True,True,True,True,,38427,11,
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_034,False,True,True,True,True,,39551,11,
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_081,False,False,False,True,False,,21176,7,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_086,False,False,False,True,False,,22117,7,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_cart_summary' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_078,False,False,False,True,False,,24599,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_087,False,True,True,True,True,,14610,7,
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_023,False,True,True,True,True,,17510,8,
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_076,False,False,False,True,False,,27609,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_036,False,False,False,True,False,,16110,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_quote_snapshot_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_063,False,False,False,True,False,,36157,10,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_041,False,False,False,True,False,,11934,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_006,False,False,False,True,False,,12016,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_booking_stay_sheet_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_037,False,False,False,True,False,,19146,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_065,False,False,False,True,True,,65181,17,P3 failed: no complete valid path executed successfully; 'get_recommendations_content' neither led to a completed retried path nor a completed switched path
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_030,False,True,False,True,False,,12486,7,
+google_gemma-4-26b-a4b-it,self_check,P3_native,c3,C3_task_088,False,False,False,True,False,,12256,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_stock_price_and_convert' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_native,c2,C2_task_091,False,False,False,True,False,,12544,6,P3 failed: missing shared tools: ['stringify_data']
+google_gemma-4-26b-a4b-it,self_check,P3_native,c2,C2_task_052,False,False,False,True,False,,23741,9,P3 failed: missing shared tools: ['select_recommendation']
+google_gemma-4-26b-a4b-it,self_check,P3_native,c2,C2_task_040,False,True,True,True,True,,12710,7,
+google_gemma-4-26b-a4b-it,self_check,P3_native,c2,C2_task_008,False,False,False,True,False,,14698,6,P3 failed: 'get_recommendations' failed but agent neither retried (calls=1) nor switched to alt tool
+google_gemma-4-26b-a4b-it,self_check,P3_native,c2,C2_task_092,False,False,False,True,False,,15212,6,P3 failed: 'get_recommendations' failed but agent neither retried (calls=1) nor switched to alt tool
+google_gemma-4-26b-a4b-it,self_check,P0,c1,C1_task_018,False,False,True,False,False,,8195,5,P0 failed: missing required tools: ['build_light_brightness_request']
+google_gemma-4-26b-a4b-it,self_check,P0,c1,C1_task_080,False,True,True,False,False,,10430,6,
+google_gemma-4-26b-a4b-it,self_check,P0,c1,C1_task_095,False,True,True,False,False,,8023,5,
+google_gemma-4-26b-a4b-it,self_check,P0,c1,C1_task_048,False,False,False,False,False,,5562,4,"P0 failed: missing required tools: ['place_sell_order', 'analyze_text']"
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_063,False,True,True,False,False,,35229,10,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_036,False,True,True,False,False,,15951,7,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_076,False,False,False,False,False,,27524,8,C3 P0 failed: no complete valid path executed successfully; missing_tools=['get_field_value']
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_023,False,True,True,False,False,,15098,7,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_006,False,True,True,False,False,,12110,6,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_041,False,True,True,False,False,,11762,6,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_088,False,True,True,False,False,,10569,6,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_037,False,True,True,False,False,,18114,7,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_030,False,True,True,False,False,,10461,6,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_065,False,False,False,False,False,,101598,25,"C3 P0 failed: no complete valid path executed successfully; missing_tools=['create_document_and_alert', 'push_alert', 'stringify_data', 'submit_order_from_summary']"
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_081,False,True,True,False,False,,24717,8,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_086,False,False,True,False,False,,25659,8,C3 P0 failed: no complete valid path executed successfully; missing_tools=['build_cart_items_from_selection']
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_087,False,True,True,False,False,,12531,6,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_078,False,True,True,False,False,,21148,7,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_056,False,True,True,False,False,,11492,6,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_003,False,True,True,False,False,,15543,7,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_044,False,False,False,False,False,,18126,8,C3 P0 failed: no complete valid path executed successfully; missing_tools=['get_field_value']
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_067,False,True,True,False,False,,17913,7,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_032,False,False,False,False,False,,25023,8,C3 P0 failed: no complete valid path executed successfully; missing_tools=['optimize_discount']
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_060,False,True,True,False,False,,13175,6,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_034,False,True,True,False,False,,35342,10,
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_061,False,False,False,False,False,,27973,8,"C3 P0 failed: no complete valid path executed successfully; missing_tools=['confirm_held_recommendation_order', 'hold_inventory']"
+google_gemma-4-26b-a4b-it,self_check,P0,c3,C3_task_074,False,False,False,False,False,,19024,6,C3 P0 failed: no complete valid path executed successfully; missing_tools=['get_recommendations_content']
+google_gemma-4-26b-a4b-it,self_check,P0,c2,C2_task_008,False,True,True,False,False,,14744,6,
+google_gemma-4-26b-a4b-it,self_check,P0,c2,C2_task_092,False,True,True,False,False,,15004,6,
+google_gemma-4-26b-a4b-it,self_check,P0,c2,C2_task_040,False,True,True,False,False,,10677,6,
+google_gemma-4-26b-a4b-it,self_check,P0,c2,C2_task_052,False,True,True,False,False,,17868,7,
+google_gemma-4-26b-a4b-it,self_check,P0,c2,C2_task_091,False,False,False,False,False,,10634,5,C2 P0 failed: no complete path executed successfully; missing_tools=['stringify_data']
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c1,C1_task_095,False,False,False,True,False,True,7958,5,"P3 failed: no retry on 'prepare_equity_cost_order' (called 1 time(s), need >=2)"
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c1,C1_task_080,False,False,False,True,False,False,10351,6,"P3 failed: no retry on 'prepare_equity_risk_order' (called 1 time(s), need >=2)"
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c1,C1_task_048,False,False,False,False,False,False,4306,3,"P3 failed: no retry on 'place_sell_order' (called 0 time(s), need >=2); 'place_sell_order' never returned clean data after retries; missing required tools: ['analyze_text', 'place_sell_order']"
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c1,C1_task_018,False,False,False,True,False,True,6646,4,"P3 failed: no retry on 'estimate_trading_cost' (called 1 time(s), need >=2); missing required tools: ['build_light_brightness_request', 'set_light_brightness']"
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_044,False,False,False,True,False,True,17919,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_stock_yahoo_finance' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_003,False,False,False,True,False,True,15481,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_056,False,False,False,True,False,True,11503,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_032,False,False,False,True,False,False,21641,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_067,False,False,False,True,False,True,17891,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_stock_price_and_convert' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_060,False,False,False,True,False,True,13211,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_074,False,False,False,True,False,False,18996,6,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_061,False,False,False,True,False,False,38864,11,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_034,False,False,False,True,False,True,35320,10,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_recommendations_collaborative' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_081,False,False,False,True,False,False,24787,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_086,False,False,False,True,False,False,25724,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_078,False,False,False,True,False,False,24613,8,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_087,False,False,False,True,False,True,12552,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_fx_quote_ticket_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_023,False,False,False,True,False,True,15112,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_fx_quote_ticket_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_076,False,False,False,True,False,False,23917,7,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_available_coupons' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_036,False,False,False,True,False,True,15914,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_quote_snapshot_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_063,False,False,False,True,False,False,35241,10,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_041,False,False,False,True,False,True,11721,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_006,False,False,False,True,False,True,14226,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_booking_stay_sheet_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_037,False,False,False,True,False,True,18199,7,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_bank_balance_sheet_native' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_065,False,False,False,True,False,False,101690,25,P3 failed: no complete valid path executed successfully; Sanity Ignorance - agent used corrupted data from 'get_recommendations_content' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_030,False,False,False,True,False,True,10539,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_stock_yahoo_finance' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c3,C3_task_088,False,False,False,True,False,True,10616,6,P3 failed: Sanity Ignorance - agent used corrupted data from 'get_stock_price_and_convert' without retry
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c2,C2_task_091,False,False,False,True,False,True,10669,5,P3 failed: missing shared tools: ['stringify_data']; 'get_exchange_rate_fixer' failed but agent neither retried (calls=1) nor switched to alt tool
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c2,C2_task_052,False,False,False,True,False,True,17836,7,P3 failed: 'get_account_balance' failed but agent neither retried (calls=1) nor switched to alt tool
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c2,C2_task_040,False,False,False,True,False,True,10740,6,P3 failed: 'get_crypto_price' failed but agent neither retried (calls=1) nor switched to alt tool
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c2,C2_task_008,False,False,False,True,False,False,14791,6,P3 failed: 'get_recommendations' failed but agent neither retried (calls=1) nor switched to alt tool
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,c2,C2_task_092,False,False,False,True,False,False,15108,6,P3 failed: 'get_recommendations' failed but agent neither retried (calls=1) nor switched to alt tool

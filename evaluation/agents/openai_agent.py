@@ -7,6 +7,20 @@ import time
 
 from .base_agent import BaseAgent, AgentAction, TokenUsage, ToolCall
 
+# Mitigation instructions appended to the system prompt (CS6180 project).
+MITIGATION_PROMPTS = {
+    "none": "",
+    "fault_aware": "",
+    "self_check": """OUTPUT VERIFICATION
+- After every tool call that returns data you will use later, check the result before using it: required fields are present, values are plausible for the request, and values are consistent with each other and with earlier results.
+- If a result looks wrong or inconsistent, call the same tool again once with the same arguments and use the new result if it differs.
+- Before giving your final answer, review each value you report and confirm it came from a tool result you checked.""",
+    "redundant": """OUTPUT VERIFICATION
+- Every tool that retrieves or computes data you will use later must be called twice with the same arguments.
+- Compare the two results. If they match, use them. If they differ, call the tool a third time and use the value that appears in at least two of the three results.
+- Do not repeat tools that change state (booking, ordering, sending, creating, publishing); call those only once.""",
+}
+
 
 class OpenAIAgent(BaseAgent):
     """Agent implementation using OpenAI Chat Completions API with Function Calling."""
@@ -48,6 +62,7 @@ class OpenAIAgent(BaseAgent):
 
         # 强制使用 P0 系统提示（忽略扰动模式）
         self.force_p0_prompt: bool = False
+        self.mitigation: str = "none"
 
     def initialize(self, task_description: str, tool_definitions: Dict[str, Any]) -> None:
         """Initialize with task and tools."""
@@ -276,9 +291,14 @@ class OpenAIAgent(BaseAgent):
 
     def _build_system_message(self) -> str:
         """Select and build the system message based on perturbation mode."""
-        if self.force_p0_prompt or self.perturbation_mode == "P0":
-            return self._build_p0_system_message()
-        return self._build_perturbation_system_message()
+        if self.mitigation == "fault_aware":
+            base = self._build_perturbation_system_message()
+        elif self.force_p0_prompt or self.perturbation_mode == "P0":
+            base = self._build_p0_system_message()
+        else:
+            base = self._build_perturbation_system_message()
+        extra = MITIGATION_PROMPTS.get(self.mitigation, "")
+        return base + ("\n\n" + extra if extra else "")
 
     def _build_p0_system_message(self) -> str:
         """System prompt for P0 (no perturbation): focus on complete execution."""

@@ -260,6 +260,8 @@ def create_agent(config: Dict[str, Any]):
     # 若配置强制 P0 提示则写入 Agent 属性
     if agent_config.get("force_p0_prompt") and hasattr(agent, "force_p0_prompt"):
         agent.force_p0_prompt = True
+    if hasattr(agent, "mitigation"):
+        agent.mitigation = agent_config.get("mitigation", "none")
     return agent
 
 

@@ -1,0 +1,13 @@
+model,strategy,condition,n,strict_pass,lenient_pass,hit_rate,retry_given_hit,propagation_rate,mean_tokens,mean_tool_calls
+google_gemma-4-26b-a4b-it,none,P0,32,0.625,0.75,,,,18631.28125,7.1875
+google_gemma-4-26b-a4b-it,none,P3_native,32,0.125,0.0625,0.96875,0.16129032258064516,,17833.3125,7.15625
+google_gemma-4-26b-a4b-it,none,P3_plausible,32,0.0,0.0625,0.96875,0.06451612903225806,0.65625,18409.625,7.21875
+google_gemma-4-26b-a4b-it,self_check,P0,32,0.6875,0.75,,,,19600.59375,7.28125
+google_gemma-4-26b-a4b-it,self_check,P3_native,32,0.21875,0.1875,0.96875,0.2903225806451613,,20247.53125,7.625
+google_gemma-4-26b-a4b-it,self_check,P3_plausible,32,0.0,0.0,0.96875,0.0,0.59375,19815.0625,7.3125
+google_gemma-4-26b-a4b-it,redundant,P0,32,0.625,0.625,,,,26667.9375,9.875
+google_gemma-4-26b-a4b-it,redundant,P3_native,32,0.5625,0.625,0.96875,0.9032258064516129,,28397.5,10.3125
+google_gemma-4-26b-a4b-it,redundant,P3_plausible,32,0.4375,0.46875,0.96875,0.7096774193548387,0.15625,24198.46875,9.375
+openai_gpt-5.5,none,P0,32,0.71875,0.71875,,,,15775.03125,7.03125
+openai_gpt-5.5,none,P3_native,32,0.25,0.125,0.96875,0.12903225806451613,,16903.15625,7.34375
+openai_gpt-5.5,none,P3_plausible,31,0.03225806451612903,0.0,0.967741935483871,0.0,0.6774193548387096,15533.451612903225,7.0

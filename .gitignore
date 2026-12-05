@@ -20,3 +20,12 @@ batch_eval_*.log
 # Data (perturbed tasks + templates) — distributed separately
 data/
 data.zip
+evaluation/configs/generated/
+*.bak
+.venv/
+data/
+data_download/
+evaluation/results/
+evaluation/results_plausible/
+evaluation/runs/
+*.log

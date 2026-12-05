@@ -2,7 +2,7 @@
 
 # ========== Agent Configuration ==========
 agent:
-  # Agent type: openai, anthropic, vllm, mcp
+  # Agent type: "openai"
   #
   # Tool calling paradigms:
   # - openai:    OpenAI API with native function calling (tools parameter)
@@ -16,21 +16,21 @@ agent:
   type: "openai"
 
   # Model settings
-  # model: "gemini-3-pro-preview"
-  model: "qwen3.5-35b-a3b"
+  # model: ""
+  model: "openai/gpt-5.5"
   temperature: 1
   max_tokens: 16000
 
   # API credentials (use environment variables for security)
-  api_key: ""
-  base_url: ""
+  api_key: "${OPENAI_API_KEY}"
+  base_url: "https://openrouter.ai/api/v1"
 
 # ========== Judge Configuration ==========
 judge:
-  model: "gpt-5.5"
+  model: "openai/gpt-5.5"
   temperature: 1
-  api_key: ""
-  base_url: ""
+  api_key: "${OPENAI_API_KEY}"
+  base_url: "https://openrouter.ai/api/v1"
 
 
 # ========== Execution Configuration ==========

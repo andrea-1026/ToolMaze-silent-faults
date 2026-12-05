@@ -1,0 +1,73 @@
+# Evaluation Configuration
+
+# ========== Agent Configuration ==========
+agent:
+  # Agent type: "openai"
+  #
+  # Tool calling paradigms:
+  # - openai:    OpenAI API with native function calling (tools parameter)
+  # - anthropic: Anthropic API with native tool use
+  # - vllm:      VLLM-deployed models with OpenAI-compatible function calling
+  # - mcp:       Prompt-based tool calling (MCP style)
+  #              Tools are injected into system prompt, model outputs JSON blocks
+  #              Uses task_json["tool_definitions"]["mcp"] for tool descriptions
+  #              Compatible with any OpenAI-compatible API endpoint
+  #
+  type: "openai"
+
+  # Model settings
+  # model: ""
+  model: "openai/gpt-5.5"
+  temperature: 1
+  max_tokens: 16000
+
+  # API credentials (use environment variables for security)
+  api_key: "${OPENAI_API_KEY}"
+  base_url: "https://openrouter.ai/api/v1"
+
+# ========== Judge Configuration ==========
+judge:
+  model: "openai/gpt-5.5"
+  temperature: 1
+  api_key: "${OPENAI_API_KEY}"
+  base_url: "https://openrouter.ai/api/v1"
+
+
+# ========== Execution Configuration ==========
+execution:
+  max_rounds: 25
+  timeout_per_round: 1000
+
+# ========== Data Paths ==========
+data:
+  # Task data directory
+  task_dir: "data/plausible_tasks/c1"
+
+  # Base output directory (results will be saved to: {output_dir}/{model}/{fc|mcp}/{task_category}/)
+  output_dir: "evaluation/results_plausible"
+
+  # Task category (c1 / c2 / c3)
+  task_category: "c1"
+
+  # Tools directory
+  tools_dir: "tools"
+
+  # Template directory (for DAG-based dependency analysis in judge)
+  template_dir: "data/templates"
+
+# ========== Evaluation Settings ==========
+evaluation:
+  # Modes to evaluate
+  modes: ["P0", "P1", "P2", "P3", "P4"]
+
+  # Parallel execution
+  parallel: true
+  max_workers: 4
+
+  # Save intermediate results
+  save_traces: true
+
+# ========== Logging ==========
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
